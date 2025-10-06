@@ -1,0 +1,36 @@
+# 环境变量和敏感数据
+.env
+.env.local
+.env.production
+*.env
+
+# API Tokens 和密钥
+*.key
+*.pem
+*_token
+*_secret
+
+# 日志文件
+*.log
+npm-debug.log*
+
+# 依赖目录
+node_modules/
+
+# 构建输出
+/dist
+/build
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 本地数据备份
+data/local-*
+*.backup
